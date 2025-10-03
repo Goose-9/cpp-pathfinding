@@ -1,0 +1,36 @@
+# Build trees
+/build/
+/out/
+/dist/
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.ninja
+*.cmake
+rules.ninja
+compile_commands.json
+
+# Binaries / libs
+*.exe
+*.dll
+*.lib
+*.pdb
+*.obj
+*.o
+*.a
+*.so
+*.dylib
+
+# IDE/editor
+.vscode/
+.vs/
+.idea/
+*.code-workspace
+.DS_Store
+Thumbs.db
+
+# Logs / misc
+*.log
